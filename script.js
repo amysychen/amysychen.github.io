@@ -30,8 +30,6 @@
     });
   }
 
-  initSpinningPhoto(document.querySelector(".panel-photo-wrap"));
-  initSpinningPhoto(document.querySelector(".about-image .image-wrapper"));
 
   var nav = document.querySelector(".nav");
   var menuToggle = document.querySelector(".menu-toggle");
@@ -69,7 +67,7 @@
     { rootMargin: "-50% 0px -50% 0px", threshold: 0 }
   );
 
-  document.querySelectorAll("#about, #experience, #skills, #contact").forEach(function (section) {
+  document.querySelectorAll("#about, #experience, #skills, #projects, #contact").forEach(function (section) {
     observer.observe(section);
   });
 })();

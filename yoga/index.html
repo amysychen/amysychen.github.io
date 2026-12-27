@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Amy Chen — Yoga Teacher in NYC" />
+  <title>Amy Chen — Yoga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <a href="#content" class="skip-link">Skip to Content</a>
+
+  <div class="layout">
+    <aside class="left-panel" aria-label="Name">
+      <div class="panel-photo-wrap">
+        <img src="../amy-profile.png" alt="Amy Chen" class="panel-photo" />
+      </div>
+      <p class="panel-greeting">Hi, I'm Amy</p>
+      <p class="panel-tagline">I hold space for movement.</p>
+      <a href="https://www.linkedin.com/in/amysychen/" target="_blank" rel="noopener noreferrer" class="panel-linkedin" aria-label="LinkedIn">LinkedIn</a>
+    </aside>
+
+    <div class="right-panel">
+      <header class="header">
+        <nav class="nav" aria-label="Main">
+          <ol class="nav-list">
+            <li><a href="#about"><span class="nav-number">01.</span> About</a></li>
+            <li><a href="#contact"><span class="nav-number">02.</span> Contact</a></li>
+            <li><a href="/">Home</a></li>
+          </ol>
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <main id="content">
+        <section class="hero">
+          <p class="hero-greeting">yoga teacher</p>
+          <p class="hero-desc">
+            Add your yoga bio and offerings here.
+          </p>
+          <a href="#contact" class="btn-cta">Get in touch</a>
+        </section>
+
+        <section id="about" class="section">
+          <h2 class="section-heading">
+            <span class="section-number">01.</span> About
+          </h2>
+          <div class="about-text">
+            <p>Add your yoga background, certifications, and teaching style here.</p>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+          <p class="contact-label">02. Let's Connect</p>
+          <h2 class="contact-heading">Get In Touch</h2>
+          <p class="contact-desc">
+            Interested in classes or private sessions? Say hello.
+          </p>
+          <a href="mailto:amychen.syc@gmail.com" class="btn-email">amychen.syc@gmail.com</a>
+          <ul class="contact-links">
+            <li><a href="mailto:amychen.syc@gmail.com" aria-label="Email">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/amysychen/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a></li>
+          </ul>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Designed &amp; built by Amy Chen</p>
+      </footer>
+    </div>
+  </div>
+
+  <script src="../script.js"></script>
+</body>
+</html>
