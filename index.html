@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="landing.css" />
+  <link rel="stylesheet" href="landing.css?v=2" />
 </head>
 <body>
   <main class="stage">
@@ -16,30 +16,29 @@
       <p>Hi! I'm Amy. I get things done.</p>
       <h1>What brings you here?</h1>
     </div>
-    <div class="portrait">
-      <div class="sun"></div>
-      <img src="amy-cutout.png" alt="Amy Chen, smiling, in a black blazer" width="400" height="400" />
-    </div>
-    <div class="floor">
-      <nav class="choices" aria-label="Pages">
-        <div class="ball" aria-hidden="true"><div class="dot"></div></div>
-        <a href="/resume" class="choice resume">
-          <span class="choice-title">I'm hiring</span>
-          <span class="choice-link">See my resume<span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span></span>
-        </a>
-        <a href="/projects" class="choice projects">
-          <span class="choice-title">I'm curious</span>
-          <span class="choice-link">See my projects<span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span></span>
-        </a>
-        <a href="/yoga" class="choice yoga">
-          <span class="choice-title">I want to move</span>
-          <span class="choice-link">Practice yoga with me<span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span></span>
-        </a>
-      </nav>
-      <div class="contact">
-        <a href="mailto:amychen.syc@gmail.com">Email me</a>
-        <a href="https://www.linkedin.com/in/amysychen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <nav class="choices" aria-label="Pages">
+      <div class="hill"></div>
+      <div class="portrait">
+        <div class="sun"></div>
+        <div class="cutout"><img src="amy-cutout.png" alt="Amy Chen, smiling, in a black blazer" width="400" height="400" /></div>
       </div>
+      <div class="ball" aria-hidden="true"><div class="dot"></div></div>
+      <a href="/resume" class="choice resume">
+        <span class="choice-text"><span class="choice-title">Resume</span><span class="choice-note">See my resume</span></span>
+        <span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+      </a>
+      <a href="/projects" class="choice projects">
+        <span class="choice-text"><span class="choice-title">Projects</span><span class="choice-note">See my projects</span></span>
+        <span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+      </a>
+      <a href="/yoga" class="choice yoga">
+        <span class="choice-text"><span class="choice-title">Yoga</span><span class="choice-note">Practice with me</span></span>
+        <span class="choice-arrow"><svg viewBox="0 0 24 16" width="24" height="16" aria-hidden="true"><path d="M2 8h19M15 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+      </a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:amychen.syc@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/amysychen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
   </main>
 </body>
